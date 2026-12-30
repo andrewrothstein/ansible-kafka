@@ -2,7 +2,9 @@
 kafka_download_timeout_seconds: 600
 kafka_install_parent_dir: /usr/local
 
-kafka_mirror: https://archive.apache.org/dist/kafka
+# The CDN only carries current releases. For an older version, override this with
+# https://archive.apache.org/dist/kafka or a mirror you trust.
+kafka_mirror: https://dlcdn.apache.org/kafka
 kafka_scala_ver: '2.13'
 kafka_ver: 4.4.0
 
